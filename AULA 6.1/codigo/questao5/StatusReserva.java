@@ -1,0 +1,3 @@
+public enum StatusReserva {
+    CONFIRMADA, CHECK_IN_REALIZADO, CHECK_OUT_REALIZADO, CANCELADA
+}
