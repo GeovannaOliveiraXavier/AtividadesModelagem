@@ -6,6 +6,7 @@
 **Disciplina:** Modelagem de Domínio
 **Professor:** Victor Sobreira
 **Repositório:** https://github.com/GeovannaOliveiraXavier/AtividadesModelagem
+**Vídeo de apresentação:** https://youtu.be/xyziMsJh4XY
 
 ---
 
